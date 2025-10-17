@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chat Widget</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Floating Chat Button -->
+  <div id="chat-button" class="chat-button">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <!-- Chat Widget Container -->
+  <div id="chat-widget" class="chat-widget">
+    <!-- Chat Header -->
+    <div class="chat-header">
+      <div class="chat-header-info">
+        <div class="chat-avatar">
+          <img src="assets/images/pidimalogo.png" alt="Pidima Logo" class="logo-img">
+        </div>
+        <div class="chat-title">
+          <h3>Pidima Support</h3>
+          <p>We're here to help!</p>
+        </div>
+      </div>
+      <div class="chat-header-actions">
+        <button id="theme-toggle" class="theme-toggle" title="Toggle theme">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button id="chat-close" class="chat-close">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Messages Area -->
+    <div id="chat-messages" class="chat-messages">
+      <div class="message bot-message">
+        <div class="message-avatar">
+          <img src="assets/images/pidimalogo.png" alt="Pidima" class="avatar-img">
+        </div>
+        <div class="message-content">
+          <p>Hello! How can I help you today?</p>
+          <span class="message-time">Just now</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Input Area -->
+    <div class="chat-input-container">
+      <div class="chat-input-wrapper">
+        <button id="emoji-button" class="emoji-button" type="button">😊</button>
+        <input type="text" id="chat-input" placeholder="Type your message..." autocomplete="off">
+        <button id="send-button" class="send-button" type="button">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="m22 2-7 20-4-9-9-4z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="m22 2-10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Emoji Picker -->
+    <div id="emoji-picker" class="emoji-picker">
+      <div class="emoji-grid">
+        <span class="emoji-option">😊</span>
+        <span class="emoji-option">😂</span>
+        <span class="emoji-option">❤️</span>
+        <span class="emoji-option">👍</span>
+        <span class="emoji-option">🙏</span>
+        <span class="emoji-option">😢</span>
+        <span class="emoji-option">😮</span>
+        <span class="emoji-option">😡</span>
+        <span class="emoji-option">🔥</span>
+        <span class="emoji-option">✨</span>
+        <span class="emoji-option">🎉</span>
+        <span class="emoji-option">💯</span>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
