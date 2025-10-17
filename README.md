@@ -29,6 +29,11 @@ A modern, responsive chat widget built with vanilla HTML, CSS, and JavaScript, f
 - **Modular CSS** with clear separation of concerns
 - **Mobile-first responsive** design for all screen sizes
 
+
+<img width="426" height="776" alt="Screenshot 2025-10-17 at 1 00 11 PM" src="https://github.com/user-attachments/assets/d192a95a-f743-4f7a-b8c7-126db6542a5c" />
+<img width="426" height="718" alt="Screenshot 2025-10-17 at 1 00 21 PM" src="https://github.com/user-attachments/assets/99b3ec18-62aa-4506-b60f-964d1d7e4a0c" />
+
+
 ## 🔧 Assumptions & Use Cases
 
 ### **Primary Use Case**
