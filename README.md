@@ -96,6 +96,3 @@ chat-widget/
 - **Analytics tracking** for user interactions
 - **Custom themes** for different brands
 
----
-
-*Built with ❤️ using vanilla web technologies for maximum compatibility and performance.*
